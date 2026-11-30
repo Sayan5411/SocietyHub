@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # SocietyHub
 
 Apartment-based Hyperlocal Commerce & Home Services Platform
@@ -180,5 +181,9 @@ npm run build
 - [ ] Phase 10: Testing & Deployment
 
 ## License
+
+Proprietary - SocietyHub Team
+=======
+# SocietyHub
 
 Proprietary - SocietyHub Team
